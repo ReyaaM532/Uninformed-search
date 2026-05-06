@@ -1,0 +1,11 @@
+Microsoft Windows [Version 10.0.26200.8246]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Admin>cd Documents\Lab
+
+C:\Users\Admin\Documents\lab>python uninformed_test.py
+BFS: ['A', 'B', 'C', 'D', 'E', 'F', 'G']
+DFS: ['A', 'B', 'D', 'E', 'G', 'C', 'F']
+IDDFS: [(0, ['A']), (1, ['A', 'B', 'C']), (2, ['A', 'B', 'D', 'E', 'C', 'F']), (3, ['A', 'B', 'D', 'E', 'G', 'C', 'F'])]
+
+C:\Users\Admin\Documents\lab>
